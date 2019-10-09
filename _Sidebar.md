@@ -1,2 +1,2 @@
 [Home](Home)
-[Test](Second page)
+[Test](Second_page)
